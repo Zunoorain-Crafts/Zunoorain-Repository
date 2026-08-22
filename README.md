@@ -1,3 +1,3 @@
 # Zunoorain-Repository
-This is my first Repository 
-Author <br>Zunoorain Haider 
+This is my first Repository <br>
+Author Zunoorain Haider 
